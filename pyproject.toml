@@ -28,7 +28,7 @@ test = [
     "tox==4.71.1",
     "tox-uv==1.40.1",
     "pytest==9.2.0",
-    "coverage==7.18.0",
+    "coverage==7.18.1",
 ]
 
 [tool.uv]
